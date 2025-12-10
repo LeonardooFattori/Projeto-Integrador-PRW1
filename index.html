@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Runner Game (versão final)</title>
+    <link rel="stylesheet" href="./style/styles.css" />
+</head>
+<body>
+    <img id="player" src="./images/player.png" alt="" />
+    <img id="player_red" src="./images/player_red.png" alt="" style="display: none;" />
+    <img id="player_green" src="./images/player_green.png" alt="" style="display: none;" />
+    <img id="player_blue" src="./images/player_blue.png" alt="" style="display: none;" />
+    <img id="layer1" src="./images/layer-1.png" alt="" />
+    <img id="layer2" src="./images/layer-2.png" alt="" />
+    <img id="layer3" src="./images/layer-3.png" alt="" />
+    <img id="layer4" src="./images/layer-4.png" alt="" />
+    <img id="layer5" src="./images/layer-5.png" alt="" />
+    <img id="enemy_fly" src="./images/enemy_fly.png" alt="" />
+    <img id="enemy_plant" src="./images/enemy_plant.png" alt="" />
+    <img id="enemy_spider" src="./images/enemy_spider_big.png" alt="" />
+    <img id="fire" src="./images/fire.png" alt="" />
+    <img id="collisionAnimation" src="./images/boom.png" alt="" />
+    <img id="lives" src="./images/heart.png" alt="" />
+    <audio id="boom_sfx" src="./images/boom.wav" preload="auto"></audio>
+
+    <canvas id="canvas1"></canvas>
+
+    <div id="pre-game-menu">
+        <div id="avatar-carousel" class="ui-container">
+            <div class="selection-title">Selecione Seu Avatar</div>
+            <div class="carousel-controls">
+                <button id="prev-skin-btn">←</button>
+                <span id="current-skin-name">Padrão</span>
+                <button id="next-skin-btn">→</button>
+            </div>
+        </div>
+        <div id="difficulty-select" class="ui-container">
+            <div class="selection-title">Selecione a Dificuldade</div>
+            <div class="difficulty-options">
+                <button id="easy-btn" data-difficulty="easy" class="difficulty-option selected">⭐ Fácil (Mais Vidas)</button>
+                <button id="medium-btn" data-difficulty="medium" class="difficulty-option">⭐⭐ Médio (Equilibrado)</button>
+                <button id="hard-btn" data-difficulty="hard" class="difficulty-option">⭐⭐⭐ Difícil (Mais Rápido)</button>
+            </div>
+            <button id="start-game-btn" class="start-button">INICIAR JOGO</button>
+        </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
